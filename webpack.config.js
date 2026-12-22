@@ -33,7 +33,8 @@ module.exports = {
           options: {
             presets: [
               '@babel/preset-env',
-              '@babel/preset-react',
+              // Sin NODE_ENV, Babel elige el JSX de desarrollo, que no existe en el React de producción.
+              ['@babel/preset-react', { development: false }],
               '@babel/preset-typescript'
             ]
           }

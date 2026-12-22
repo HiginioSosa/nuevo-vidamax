@@ -29,21 +29,21 @@ Nuevo Vidamax es una aplicación web informativa que presenta los seguros de vid
 ## 🚀 Tecnologías Utilizadas
 
 ### Core
-- **React 19.2.0** - Biblioteca de JavaScript para construir interfaces de usuario
-- **TypeScript 5.9.3** - Superset de JavaScript que añade tipado estático
-- **React Router DOM 7.9.4** - Enrutamiento declarativo para React
+- **React 19.3.1** - Biblioteca de JavaScript para construir interfaces de usuario
+- **TypeScript 7.1.2** - Superset de JavaScript que añade tipado estático
+- **React Router DOM 7.18.8** - Enrutamiento declarativo para React
 
 ### Build Tools
-- **Webpack 5.102.1** - Module bundler para empaquetar la aplicación
-- **Babel 7.28.x** - Transpilador de JavaScript para compatibilidad con navegadores
+- **Webpack 5.114.2** - Module bundler para empaquetar la aplicación
+- **Babel 8.1.x** - Transpilador de JavaScript para compatibilidad con navegadores
 - **TypeScript Compiler** - Compilador de TypeScript
 
 ### Estilos
-- **SASS/SCSS 1.93.2** - Preprocesador CSS con características avanzadas
+- **SASS/SCSS 2.3.0** - Preprocesador CSS con características avanzadas
 - **CSS Modules** - Estilos encapsulados por componente
 
 ### Development Tools
-- **Webpack Dev Server 5.2.2** - Servidor de desarrollo con hot reload
+- **Webpack Dev Server 6.4.1** - Servidor de desarrollo con hot reload
 - **TS Loader** - Carga y transpila archivos TypeScript
 - **Sass Loader** - Compila archivos SCSS a CSS
 
@@ -51,8 +51,8 @@ Nuevo Vidamax es una aplicación web informativa que presenta los seguros de vid
 
 Antes de comenzar, asegúrate de tener instalado:
 
-- **Node.js** (versión 16 o superior)
-- **npm** (versión 7 o superior) o **yarn**
+- **Node.js** 26
+- **npm** 11 (incluido con Node 26) o **yarn**
 
 Para verificar las versiones instaladas:
 
