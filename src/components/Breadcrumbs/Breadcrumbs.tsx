@@ -15,7 +15,7 @@ const Breadcrumbs: React.FC = () => {
     '/inicio': 'Inicio',
     '/nuestros-seguros': 'Nuestros Seguros',
     '/centro-ayuda': 'Centro de Ayuda',
-    '/polizas': 'Pólizas',
+    '/polizas': 'PÃ³lizas',
   };
 
   // Construir el breadcrumb basado en la ruta actual
@@ -28,7 +28,7 @@ const Breadcrumbs: React.FC = () => {
 
     // Si no estamos en inicio, agregar la ruta actual
     if (currentPath !== '/inicio' && currentPath !== '/') {
-      const currentLabel = routeNames[currentPath] || 'Página';
+      const currentLabel = routeNames[currentPath] || 'PÃ¡gina';
       breadcrumbs.push({ label: currentLabel, path: currentPath });
 
       // Si estamos en nuestros-seguros, agregar "Nuevo Vidamax"
@@ -49,7 +49,7 @@ const Breadcrumbs: React.FC = () => {
           const isLast = index === breadcrumbs.length - 1;
 
           return (
-            <li key={crumb.path} className="breadcrumbs__item">
+            <li key={crumb.label} className="breadcrumbs__item">
               {!isLast ? (
                 <>
                   <Link to={crumb.path} className="breadcrumbs__link">
